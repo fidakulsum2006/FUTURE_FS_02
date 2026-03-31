@@ -5,6 +5,10 @@ Professional full-stack Client Lead Management System with:
 - Node.js + Express backend (REST APIs, business logic)
 - MySQL database (lead storage, statuses, notes, follow-up dates)
 
+## Live Demo
+
+Deployed app: [future-fs-02-beryl-six.vercel.app](https://future-fs-02-beryl-six.vercel.app)
+
 ## Features Implemented
 
 - Lead CRUD workflow:
